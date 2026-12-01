@@ -6,7 +6,7 @@
 [![BioConda Install](https://img.shields.io/conda/dn/bioconda/checkm-genome.svg?style=flag&label=BioConda%20install&cacheSeconds=3600)](https://anaconda.org/bioconda/checkm-genome)
 
 > [!IMPORTANT]
-> CheckM v1.4.0 has been released. It is 43% faster and requires 71% less memory than v1.2.10. See the [performance results](https://ecogenomics.github.io/CheckM/performance.html).
+> CheckM v1.4.0 was released on November 22, 2026. It is 43% faster and requires 71% less memory than v1.2.10. See the [performance results](https://ecogenomics.github.io/CheckM/performance.html).
 
 ## CheckM ≥v1.3.x changes
 
